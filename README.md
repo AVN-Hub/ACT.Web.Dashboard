@@ -2,8 +2,8 @@
 
 Admin-only responsive web dashboard for **Aravind Tuition Center**, connected to the same live Supabase backend as the **ATC Portal** mobile app.
 
-**Live URL:** [https://aravindtuition.github.io/dashboard/](https://aravindtuition.github.io/dashboard/)  
-**Repository:** [https://github.com/aravindtuition/dashboard](https://github.com/aravindtuition/dashboard)
+**Live URL:** [https://aravindtuition.github.io/dashboard/](https://aravindtuition.github.io/admin/)  
+**Repository:** [https://github.com/aravindtuition/dashboard](https://github.com/aravindtuition/admin)
 
 ---
 
@@ -47,4 +47,4 @@ npm run build
 Automated via [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) on every push to `main`:
 1. Add `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` under **Settings → Secrets and variables → Actions**.
 2. Set **Settings → Pages → Build and deployment → Source** to **GitHub Actions**.
-3. Push to `main` (or trigger **Run workflow** under **Actions**) to publish to [https://aravindtuition.github.io/dashboard/](https://aravindtuition.github.io/dashboard/).
+3. Push to `main` (or trigger **Run workflow** under **Actions**) to publish to [https://aravindtuition.github.io/dashboard/](https://aravindtuition.github.io/admin/).

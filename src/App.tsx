@@ -24,7 +24,7 @@ const DashboardRouter: React.FC = () => {
     return (
       <div className="flex min-h-[100dvh] flex-col items-center justify-center bg-[var(--bg-canvas)] text-[var(--text-main)]">
         <div className="mb-4 flex h-16 w-16 items-center justify-center overflow-hidden rounded-2xl border border-[var(--border-color)] bg-[var(--bg-surface)] p-1 shadow-lg">
-          <img src="/logo.png" alt="ATC Logo" className="h-full w-full scale-110 object-contain" />
+          <img src={`${import.meta.env.BASE_URL}logo.png`} alt="ATC Logo" className="h-full w-full scale-110 object-contain" />
         </div>
         <span className="h-6 w-6 animate-spin rounded-full border-[3px] border-[#8E7CF0]/30 border-t-[#8E7CF0]" />
       </div>

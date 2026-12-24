@@ -28,5 +28,12 @@ VITE_SUPABASE_URL=your_supabase_url
 VITE_SUPABASE_ANON_KEY=your_supabase_anon_key
 ```
 
-## Free Deployment (Optional)
-Deploy the static build (`npm run build` → `dist/`) to **Vercel**, **Netlify**, or **Cloudflare Pages** (Free Tier). Add `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` in the platform's environment variables.
+## GitHub Pages Hosting (Free & Safe)
+This repo includes `.github/workflows/deploy.yml` for automated deployment to **GitHub Pages** without committing `.env`:
+
+1. Open your GitHub repo → **Settings → Secrets and variables → Actions → New repository secret** and add:
+   - `VITE_SUPABASE_URL`
+   - `VITE_SUPABASE_ANON_KEY`
+   *(Never add your Supabase secret/service-role key or Firebase service account JSON.)*
+2. Open **Settings → Pages → Build and deployment → Source** and choose **GitHub Actions**.
+3. Run the **Deploy ATC Dashboard to GitHub Pages** workflow under **Actions** (future pushes to `main` deploy automatically).

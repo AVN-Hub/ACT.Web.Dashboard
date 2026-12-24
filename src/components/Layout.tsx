@@ -104,7 +104,7 @@ export const Layout: React.FC<{
       >
         <div className={`flex items-center ${isCompact ? '' : 'gap-3 min-w-0'}`}>
           <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-[var(--border-color)] bg-[var(--bg-surface-alt)] p-1 shadow-sm">
-            <img src="/logo.png" alt="ATC Logo" className="h-full w-full object-contain" />
+            <img src={`${import.meta.env.BASE_URL}logo.png`} alt="ATC Logo" className="h-full w-full object-contain" />
           </div>
           {!isCompact ? (
             <div className="min-w-0">

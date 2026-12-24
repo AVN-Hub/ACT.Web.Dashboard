@@ -40,7 +40,7 @@ export const LoginPage: React.FC = () => {
         <div className="mb-7 flex flex-col items-center text-center">
           <div className="mb-4 flex h-20 w-20 items-center justify-center overflow-hidden rounded-2xl border border-[#323443] bg-[#23242E] p-1 shadow-xl">
             <img
-              src="/logo.png"
+              src={`${import.meta.env.BASE_URL}logo.png`}
               alt="Aravind Tuition Center"
               className="h-full w-full scale-110 object-contain"
             />

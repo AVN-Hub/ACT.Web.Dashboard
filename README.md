@@ -2,7 +2,7 @@
 
 Admin-only responsive web dashboard for **Aravind Tuition Center**, connected to the same live Supabase backend as the **ATC Portal** mobile app.
 
-**Live URL:** [https://avn-hub.github.io/ACT.Web.Dashboard/](https://avn-hub.github.io/ACT.Web.Dashboard/)  
+**Live URL:** [https://avn-hub.github.io/ATC.Web.Dashboard/](https://avn-hub.github.io/ACT.Web.Dashboard/)  
 **Repository:** [https://github.com/AVN-Hub/ACT.Web.Dashboard](https://github.com/AVN-Hub/ACT.Web.Dashboard)
 
 ---
